@@ -15,7 +15,7 @@
   "dependencies": {
     "@astrojs/mdx": "^4.3.13",
     "@astrojs/node": "^9.5.1",
-    "@astrojs/sitemap": "^3.6.0",
+    "@astrojs/sitemap": "^3.7.6",
     "@krumio/trailhand-ui": "^1.9.26",
     "@semantic-ui/astro-lit": "^5.1.1",
     "@webcomponents/template-shadowroot": "^0.2.1",
