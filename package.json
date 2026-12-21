@@ -20,7 +20,7 @@
     "@semantic-ui/astro-lit": "^5.1.1",
     "@webcomponents/template-shadowroot": "^0.2.1",
     "astro": "^5.16.6",
-    "dayjs": "^1.11.19",
+    "dayjs": "^1.11.23",
     "luxon": "^3.7.2",
     "motion": "^14.10.1",
     "swiper": "^14.5.0"
